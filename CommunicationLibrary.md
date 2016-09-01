@@ -1,5 +1,3 @@
-# CommunicationLibrary
-
 ## Einstieg
 
 
