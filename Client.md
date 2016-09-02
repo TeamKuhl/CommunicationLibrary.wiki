@@ -23,5 +23,5 @@ client.onReceive += new ClientReceiveHandler(
 ### Nachricht senden
 ```csharp
 
-client.send(message, type);
+client.send(message, type); // String, String
 ```
