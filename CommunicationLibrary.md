@@ -25,6 +25,7 @@ In Klassen, in denen die Library benötigt wird, die Zeile `using CommunicationL
 Server server = new Server();
 server.start(12345); // port
 ```
+[=> Server](https://github.com/TeamKuhl/CommunicationLibrary/wiki/Server)
 
 #### Client
 ```csharp
@@ -32,5 +33,6 @@ server.start(12345); // port
 Client client = new Client();
 client.connect("127.0.0.1", 12345); // ip, port
 ```
+[=> Client](https://github.com/TeamKuhl/CommunicationLibrary/wiki/Client)
  
 
